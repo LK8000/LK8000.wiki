@@ -16,7 +16,7 @@ Usage:
 1. It is possible that the script will make line endings in updated files not consistent. Please verify that (and fix if needed) before final commit.
 
 Example output:  
-```Cpp
+```c
 #ifndef MAP_ZOOM
   if (AutoZoom && DisplayMode != dmCircling) {
 #else /* MAP_ZOOM */
