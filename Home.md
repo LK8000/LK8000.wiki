@@ -1,0 +1,1 @@
+Welcome to the LK8000 wiki!
