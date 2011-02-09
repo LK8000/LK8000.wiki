@@ -6,4 +6,4 @@ Welcome to the LK8000 project Developer's Guide. It is under construction right 
 * [[Windows]]
 
 ## Tips and Tricks
-* [[Code Reversibility with #ifdef]]
+* [[Code reversibility with #ifdef]]
