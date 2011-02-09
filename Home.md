@@ -5,6 +5,7 @@ Welcome to the LK8000 project Developer's Guide. It is under construction right 
 * [[Obtaining LK8000 source code]]
 * [[GIT setup]]
 * [[GIT forks guidelines]]
+* [[FAQ|GIT-FAQ]]
 
 ## Compilation Environment Setup
 * [[Linux]]
