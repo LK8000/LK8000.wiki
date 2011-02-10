@@ -18,7 +18,7 @@ Since you may have problems running pre-compiled binary because of incompatible 
 Version 0.55 is currently used by most developers, but also trunk@1449 works fine (although it generates 2 times larger executable)
 * make build directory  
 `mkdir  build`
-* build mingw32ce  
+* build mingw32ce (it will be installed into /opt/mingw32ce-0.55)  
 `../src/scripts/build-mingw32ce.sh --prefix=/opt/mingw32ce-0.55`
 * add /opt/mingw32ce-0.55/bin to your PATH setting
 
