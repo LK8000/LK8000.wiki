@@ -7,7 +7,7 @@ LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA v
 1. Go to [[http://cegcc.sourceforge.net/]] and download the older version (0.55) of cegcc (mandriva-cegcc-mingw32ce-0.55.tar.gz).
 1. Extract the tarball to the root of your disk, the package installs in the /opt/mingw32ce folder.
 1. Add /opt/mingwce32/bin to your PATH setting.
-1. Download this patched [shlobj.h](http://dingetje.homeip.net/downloads/shlobj.h) and overwrite the existing file in /opt/mingw32ce/arm-mingw32ce/include.
+1. Download this patched [shlobj.h](https://gist.github.com/820689) and overwrite the existing file in /opt/mingw32ce/arm-mingw32ce/include.
 1. Test the installation by running the makeall script for LK8000, this should result in a PNA binary.
 
 ### Building mingw32ce from sources
@@ -23,4 +23,4 @@ Version 0.55 is currently used by most developers, but also trunk@1449 works fin
 1. Add /opt/mingw32ce-0.55/bin to your PATH setting.
 
 #### Correcting shlobj.h
-In shlobj.h is incorrect declaration of SHGetSpecialFolderPath(). Replace `/opt/mingw32ce-0.55/arm-mingw32ce/include/shlobj.h` with patched [shlobj.h](http://dingetje.homeip.net/downloads/shlobj.h).
+In shlobj.h is incorrect declaration of SHGetSpecialFolderPath(). Replace `/opt/mingw32ce-0.55/arm-mingw32ce/include/shlobj.h` with patched [shlobj.h](https://gist.github.com/820689).
