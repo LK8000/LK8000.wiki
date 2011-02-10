@@ -24,8 +24,3 @@ Version 0.55 is currently used by most developers, but also trunk@1449 works fin
 
 #### Correcting shlobj.h
 In shlobj.h is incorrect declaration of SHGetSpecialFolderPath(). Replace `/opt/mingw32ce-0.55/arm-mingw32ce/include/shlobj.h` with patched [shlobj.h](http://dingetje.homeip.net/downloads/shlobj.h).
-
-## Building LK8000
-
-
-
