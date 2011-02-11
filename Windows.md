@@ -38,6 +38,7 @@ make TARGET=PC
 ```
 
 **Notes:** 
+
 * With this setup it's only possible to compile the PC version of LK8000.
 * The resulting executable is slightly larger (~10%) then the released version.
 
