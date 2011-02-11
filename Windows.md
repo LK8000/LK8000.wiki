@@ -13,6 +13,8 @@ TBW
  
 ## MinGW
 * Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit
+* Start a MinGW shell
+* Download the LK8000 sources
 * Edit the LK8000 Makefile as follows:
 
 ```
@@ -26,5 +28,7 @@ TCPATH	:=
 ```
 make TARGET=PC
 ```
+
+* Launch the build executable from within the MinGW shell
 
 **Note:** with this setup it's only possible to compile the PC version of LK8000.
