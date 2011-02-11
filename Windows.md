@@ -26,3 +26,5 @@ TCPATH	:=
 ```
 make TARGET=PC
 ```
+
+**Note:** with this setup it's only possible to compile the PC version of LK8000.
