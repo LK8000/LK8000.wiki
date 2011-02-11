@@ -1,7 +1,7 @@
 # Linux
 This page describes the steps to setup a development environment on Ubuntu for LK8000. For other linux distributions these steps are similar.
 ## Cross compiler
-LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA version of LK8000.
+LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA and Pocket PC versions of LK8000.
 
 ### Using pre-compiled binary distribution
 1. Go to [[http://cegcc.sourceforge.net/]] and download the older version (0.55) of cegcc (mandriva-cegcc-mingw32ce-0.55.tar.gz).
@@ -24,3 +24,13 @@ Version 0.55 is currently used by most developers, but also trunk@1449 works fin
 
 #### Correcting shlobj.h
 In shlobj.h is incorrect declaration of SHGetSpecialFolderPath(). Replace `/opt/mingw32ce-0.55/arm-mingw32ce/include/shlobj.h` with patched [shlobj.h](https://gist.github.com/820689).
+
+## MinGW compiler
+In order to compile the PC version of LK8000 the mingw32 (Minimalist GNU for Windows) package needs to be installed.
+This package is usually available as an add-on package for most modern Linux distributions, but of course it's also possible to build from sources.
+
+When you install as add-on package (i.e. apt-get install mingw32), it may be required to make the following changes in the Makefile of LK8000:
+```basemake
+ifeq ($(CONFIG_PC),y)
+TCPATH :=i586-mingw32msvc-
+```
