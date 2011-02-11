@@ -1,6 +1,27 @@
 # Windows
 To setup a development environment on Windows there are a number of options.
 
-* Download VMWare Player and one of the pre-build Linux images from the [VMWare Virtual Appliances Marketplace](http://www.vmware.com/appliances/). Then follow the [[Linux]] steps inside the Virtual PC.
-* Use cygwin (TBW)
-* Install [MinGW](http://www.mingw.org/) (TBW)
+## Virtual PC with Linux
+* Download and install VMWare Player
+* Download one of the pre-build Linux VMWare appliances (i.e. Ubuntu Desktop) from the [VMWare Virtual Appliances Marketplace](http://www.vmware.com/appliances/).
+* Boot the appliance in the VMWare Player
+* Follow the [[Linux]] steps inside the Virtual PC.
+
+## Cygwin
+Cygwin creates a *NIX like environment on Windows.
+TBW
+ 
+## MinGW
+* Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit
+* Edit the LK8000 Makefile as follows:
+
+```
+ifeq ($(CONFIG_PC),y)
+#TCPATH		:=i386-mingw32-
+TCPATH	:=
+```
+* Build LK8000-PC.exe with:
+
+```
+make TARGET=PC
+```
