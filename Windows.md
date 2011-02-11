@@ -23,12 +23,21 @@ ifeq ($(CONFIG_PC),y)
 TCPATH	:=
 ```
 
+and:
+
+```
+ifeq ($(CONFIG_PC),y)
+#LDLIBS		:= -lmingw32 -lcomctl32 -lkernel32 -luser32 -lgdi32 -ladvapi32 -lwinmm -lmsimg32 -lstdc++
+LDLIBS := -Wl,-Bstatic -lstdc++  -lmingw32 -lcomctl32 -lkernel32 -luser32 -lgdi32 -ladvapi32 -lwinmm -lmsimg32
+```
+
 * Build LK8000-PC.exe with:
 
 ```
 make TARGET=PC
 ```
 
-* Launch the build executable from within the MinGW shell
+**Notes:** 
+* With this setup it's only possible to compile the PC version of LK8000.
+* The resulting executable is slightly larger (~10%) then the released version.
 
-**Note:** with this setup it's only possible to compile the PC version of LK8000.
