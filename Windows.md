@@ -20,6 +20,7 @@ ifeq ($(CONFIG_PC),y)
 #TCPATH		:=i386-mingw32-
 TCPATH	:=
 ```
+
 * Build LK8000-PC.exe with:
 
 ```
