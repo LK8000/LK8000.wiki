@@ -10,7 +10,7 @@ To setup a development environment on Windows there are a number of options.
 ## Cygwin
 Cygwin creates a *NIX like environment on Windows.
 
-* Download and setup Cygwin with at least the following modules:
+* Download and setup [cygwin](http://www.cygwin.com/) with at least the following modules:
     * binutils
     * includes
     * gcc bootstrap
