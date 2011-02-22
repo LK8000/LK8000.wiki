@@ -19,3 +19,16 @@ Example output:
   if (zoom.AutoZoom() && !mode.Is(Mode::MODE_CIRCLING)) {
 #endif /* MAP_ZOOM */
 ```
+
+THE SCRIPT WILL CREATE MOST LIKELY ALMOST UNREADABLE CODE. IT IS GOOD ONLY FOR EMERGENCIES.
+
+PLEASE IF POSSIBLE DO YOUR IFDEF for code reversibility manually, for a "human readable" code.
+Use this code only if you could not do it manually, but expect the worst:
+In case of very big changes, and unreadable code, commit will be REFUSED!!!
+So please do always consider code reversibility as a necessary and not optional issue.
+See examples of options.h . Those changes were made manually. 
+For 2 years I have been using this manual approach, and I will have no mercy if someone will claim for the 
+future that he could not do it manually as well for his first time: commit refused for sure!
+Be warned. Think about reversibility. Not an optional. Paolo.
+
+
