@@ -8,9 +8,9 @@ To setup a development environment on Windows there are a number of options.
 * Follow the [[Linux]] steps inside the Virtual PC.
 
 ## Cygwin
-Cygwin creates a *NIX like environment on Windows.
+Cygwin creates a *NIX-like environment on Windows.
 
-* Download and setup [cygwin](http://www.cygwin.com/) with at least the following modules:
+* Download and set up [cygwin](http://www.cygwin.com/) with at least the following packages:
     * binutils
     * includes
     * gcc bootstrap
@@ -23,27 +23,25 @@ Cygwin creates a *NIX like environment on Windows.
     * gdb
     * the debugging stub
 
-* download the CeGcc cross compiler for PocketPC version 0.55 tarball using [http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar](http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar)
-* start a cygwin shell and go to the folder where the tarball has been downloaded
-* extract tarball with `tar -zxvf cegcc-cegcc-0.55.tar.gz`
-* issue next commands: 
+* Download the CeGcc cross compiler for PocketPC version 0.55 tarball (54 MB) by clicking here: [http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar](http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar).
+* Start a cygwin shell (e.g., using the Start Menu shortcut created during cygwin setup), and go to the folder where the tarball was downloaded.
+* Extract the tarball by entering the command `tar -zxvf cegcc-cegcc-0.55.tar.gz`.
+* Then issue the following commands: 
 ```
 cd cegcc-0.55/src
 mkdir build
 cd build
  ../scripts/build-mingw32ce.sh
 ```
-* wait...
-* wait some more...
-* the build script should eventually complete successfully and build the cross compiler in `/opt/mingw32ce/`
-* exit the cygwin shell
-* Add `/opt/mingw32ce/bin` to your PATH setting by editing `C:\cygwin\etc\profile`
-* start cygwin shell again (`printenv PATH` should show modified PATH)
+* Wait...  The build script should eventually complete successfully, having built the cross compiler in cygwin's `/opt/mingw32ce/` directory.  Confirm that this folder exists and isn't empty.
+* Exit the cygwin shell.
+* Add `/opt/mingw32ce/bin:` to the PATH setting (inserting it just after "PATH=") in the file `C:\cygwin\etc\profile`.
+* Start the cygwin shell again (`printenv PATH` should show the modified PATH).
 * Modify the LK8000 Makefile to link statically against libstdc++ like so:
 ```
 LDLIBS := -Wl,-Bstatic -lstdc++  -Wl,-Bdynamic -lcommctrl
 ```
-* make TARGET=PNA should result in an LK8000-PNA.exe
+* `make TARGET=PNA` should result in an LK8000-PNA.exe.
 
 ## MinGW
 * Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit
