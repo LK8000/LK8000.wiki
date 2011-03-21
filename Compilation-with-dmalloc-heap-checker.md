@@ -1,4 +1,3 @@
-# Compilation with DMALLOC heap checker
 DMALLOC:
 
 * checks access beyond boundaries of dynamically allocated memory blocks.
@@ -7,11 +6,11 @@ DMALLOC:
 
 To compile with DMALLOC:
 
-* install dmalloc into directory named dmalloc at the level your LK8000 source directory is placed
-* * download dmalloc.zip and unpack it into directory, or
-* * download dmalloc source codes and compile them yourself
-* clean build (delete Bin/PC)
-* call `make TARGET=PC DMALLOC=y`
+1. install dmalloc into directory named dmalloc at the level your LK8000 source directory is placed
+    * download dmalloc.zip and unpack it into directory, or
+    * download dmalloc source codes and compile them yourself
+1. clean build (delete Bin/PC)
+1. call `make TARGET=PC DMALLOC=y`
 
 DMALLOC is controlled by environment variables. See lk.bat in dmalloc.zip for sample.
 
