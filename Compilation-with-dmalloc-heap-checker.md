@@ -7,12 +7,12 @@ DMALLOC:
 To compile with DMALLOC:
 
 1. install dmalloc into directory named dmalloc at the level your LK8000 source directory is placed
-    * download dmalloc.zip and unpack it into directory, or
-    * download dmalloc source codes and compile them yourself
+    * a) download [dmalloc-win32.zip](/downloads/peclik/LK8000/dmalloc-win32.zip) and unpack it into directory, or
+    * b) download dmalloc source codes and compile them yourself (don't forget set appropriate INTERNAL_MEMORY_SPACE)
 1. clean build (delete Bin/PC)
 1. call `make TARGET=PC DMALLOC=y`
 
-DMALLOC is controlled by environment variables. See lk.bat in dmalloc.zip for sample.
+DMALLOC is controlled by environment variables. See lk.bat in [dmalloc-win32.zip](/downloads/peclik/LK8000/dmalloc-win32.zip) for example.
 
 Sample DMALLOC output:
 
