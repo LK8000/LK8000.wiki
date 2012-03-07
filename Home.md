@@ -12,5 +12,5 @@ Welcome to the LK8000 project Developer's Guide. It is under construction right 
 * [[Windows]]
 
 ## Tips and Tricks
-* [[Code reversibility with #ifdef]]
+* [[Code Reversibility with #ifdef]]
 * [[Compilation with DMALLOC heap checker]]
