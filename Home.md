@@ -1,5 +1,5 @@
 # Developer's Guide
-Welcome to the LK8000 project Developer's Guide. I's currently under construction. Please feel free to contribute. :)
+Welcome to the LK8000 project Developer's Guide. It's currently under construction. Please feel free to contribute. :)
 
 ## Git and GitHub
 * [[Obtaining LK8000 Source Code]]
