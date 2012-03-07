@@ -1,10 +1,10 @@
 # Developer's Guide
-Welcome to the LK8000 project Developer's Guide. It is under construction right now. Please feel free to contribute :)
+Welcome to the LK8000 project Developer's Guide. I's currently under construction. Please feel free to contribute. :)
 
-## GIT and GitHub
-* [[Obtaining LK8000 source code]]
-* [[GIT setup]]
-* [[GIT forks guidelines]]
+## Git and GitHub
+* [[Obtaining LK8000 Source Code]]
+* [[Git Setup]]
+* [[Git Forks Guidelines]]
 * [[FAQ|GIT-FAQ]]
 
 ## Compilation Environment Setup
@@ -13,4 +13,4 @@ Welcome to the LK8000 project Developer's Guide. It is under construction right 
 
 ## Tips and Tricks
 * [[Code Reversibility with #ifdef]]
-* [[Compilation with DMALLOC heap checker]]
+* [[Compilation with DMALLOC Heap Checker]]
