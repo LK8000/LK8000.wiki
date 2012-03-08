@@ -18,7 +18,7 @@ Before issuing a pull request to merge your modified code into the project, comp
 
 1. Choose an identifier (a "macro" name) to represent your code change (for the rest of these instructions, we'll use "CALC_ERROR_FIX").  It's a good idea to search the project for this identifier to make sure you've chosen a project-unique one.
 1. Choose the file in which to put the _#define_ line of code.  This is the line that, if commented out, will cause the project to compile as if you hadn't made any changes.  If your changes involve only one source (_*.c_ or _*.cpp_) file, then choose that file.  Otherwise, choose _options.h_.
-1. Near the top of the chosen file, add this new line of code: `#define CALC_ERROR_FIX 1`
+1. Near the top of the chosen file, add this new line of code: `#define CALC_ERROR_FIX`
 1. It's probably a good idea to add here some comments containing a brief description of the code change.  It's helpful to include the date and your name, too.
 1. If you put the _#define_ line in _options.h_, then make sure each source (_*.c_ or _*.cpp_) file you modify "includes" _options.h_, either directly (using a `#include "options.h"` line) or indirectly (through inclusion in a file already included in the modified source file).
 1. Use _#ifdef_ and _#ifndef_ directives so that your changes will be undone/reversed if the _#define_ line you created is commented out.  Here's an example, assuming that you changed only one line of code (changing "2.0" to "2.1"):
