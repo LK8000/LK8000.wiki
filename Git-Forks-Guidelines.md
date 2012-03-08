@@ -10,6 +10,6 @@ Below are guidelines for using your Git fork in a way that will help the main de
   
 **Instructions:**  
 
-1. Your master and origin/master always follow upstream/master. Please DON'T add anything to those branches. If you do, the [[Network|https://github.com/LK8000/LK8000/network]] graph will become very cluttered.
-2. If you want to add code, please create a new branch from master and do one or more commits there. After you're done and have tested your changes, please push that branch to the origin/master and create a new Pull Request.
+1. Your master and origin/master always follow upstream/master. Please DON'T add anything to any "master" branch. If you do, the [[Network|https://github.com/LK8000/LK8000/network]] graph will become very cluttered.
+2. If you want to add code, please create a new branch from master and do one or more commits in the new branch. After you're done and have tested your changes, please push that branch to the origin/master and create a new Pull Request.
 3. If you want to test changes made by other developers, please create a new branch and merge everything you want there. But please DON'T push that branch to the origin.
