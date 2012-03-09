@@ -1,5 +1,5 @@
 # Windows
-To setup a development environment on Windows there are a number of options.
+To set up a development environment on Windows, there are a number of options.
 
 ## Virtual PC with Linux
 * Download and install [VMWare Player](http://www.vmware.com/products/player/)
@@ -44,9 +44,9 @@ LDLIBS := -Wl,-Bstatic -lstdc++  -Wl,-Bdynamic -lcommctrl
 * `make TARGET=PNA` should result in an LK8000-PNA.exe.
 
 ## MinGW
-* Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit
-* Start a MinGW shell
-* Download the LK8000 sources
+* Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit.
+* Start a MinGW shell.
+* Download the LK8000 sources.
 * Edit the LK8000 Makefile as follows:
 
 ```
@@ -71,6 +71,6 @@ make TARGET=PC
 
 **Notes:** 
 
-* With this setup it's only possible to compile the PC version of LK8000.
-* The resulting executable is slightly larger (~10%) then the released version.
+* With this setup, it's only possible to compile the PC version of LK8000.
+* The resulting executable is slightly larger (~10%) than the released version.
 
