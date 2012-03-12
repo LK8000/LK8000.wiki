@@ -1,6 +1,8 @@
 ### Introduction
 
-LK8000 code changes must be made easily reversible with _#ifdef_ preprocessor directives.  The goal is to write your changes such that commenting out a single _#define_ line of code (in a single header or source file) will exactly undo, or "reverse", your changes.  This can be useful when searching for the cause of program misbehavior or when a problem is found in a given code change.
+Except for very small, simple code changes, changes must be made easily reversible with _#ifdef_ preprocessor directives.  If you aren't sure whether your changes are significant enough to warrant making them reversible, then err on the safe side by making them reversible.
+
+The goal is to write your changes such that commenting out a single _#define_ line of code (in a single header or source file) will exactly undo, or "reverse", your changes.  This can be useful when searching for the cause of program misbehavior or when a problem is found in a given code change.
 
 There are two ways to do this: (1) manually and (2) using a script.  Both ways are discussed below, but it's **strongly** recommended that you use the manual approach.  Here are some words from Paolo Ventafridda on the subject:
 
