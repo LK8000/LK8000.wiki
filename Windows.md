@@ -33,7 +33,7 @@ mkdir build
 cd build
  ../scripts/build-mingw32ce.sh
 ```
-* Wait...  The build script should eventually complete successfully, having built the cross compiler in Cygwin's `/opt/mingw32ce/` directory.  Confirm that this folder exists and isn't empty.
+* Wait...  The build script should eventually complete successfully, having built the cross-compiler in Cygwin's `/opt/mingw32ce/` directory.  Confirm that this folder exists and isn't empty.
 * Exit the Cygwin shell.
 * Replace the _shlobj.h_ file with one "patched" to work for LK8000:
     * Go to [https://gist.github.com/820689](https://gist.github.com/820689).
