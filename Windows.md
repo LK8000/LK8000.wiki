@@ -19,7 +19,7 @@ Cygwin creates a *NIX-like environment on Windows.
     * CE libraries
     * gcc, g++ complete build
     * dll complete
-    * additional libraries (threads support, C++ DLL``[Click here](https://gist.github.com/820689)s)
+    * additional libraries (threads support, C++ DLL)
     * gdb
     * the debugging stub
 
