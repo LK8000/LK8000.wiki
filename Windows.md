@@ -19,7 +19,7 @@ Cygwin creates a *NIX-like environment on Windows.
     * CE libraries
     * gcc, g++ complete build
     * dll complete
-    * additional libraries (threads support, C++ DLLs)
+    * additional libraries (threads support, C++ DLL``[Click here](https://gist.github.com/820689)s)
     * gdb
     * the debugging stub
 
@@ -35,6 +35,11 @@ cd build
 ```
 * Wait...  The build script should eventually complete successfully, having built the cross compiler in Cygwin's `/opt/mingw32ce/` directory.  Confirm that this folder exists and isn't empty.
 * Exit the Cygwin shell.
+* Replace the _shlobj.h_ file with one "patched" to work for LK8000:
+    * Go to [https://gist.github.com/820689](https://gist.github.com/820689).
+    * Click "download", and save the file.  To simplify the next steps, change the (very long) file name to something brief (e.g., _shlobj.tar.gz_), and save it in your Cygwin directory (e.g., `C:\cygwin`).
+    * Start a Cygwin shell, navigate (using the "cd" command) to the folder where you saved the downloaded file, and extract the file by executing this command: `tar -zxvf shlobj.tar.gz`.
+    * Replace the _shlobj.h_ at `cygwin/opt/mingw32ce/arm-mingw32ce/include` with the one just extracted.
 * Add `/opt/mingw32ce/bin:` to the PATH setting (inserting it just after "PATH=") in the file `C:\cygwin\etc\profile`.
 * Start the Cygwin shell again (`printenv PATH` should show the modified PATH).
 * Modify the LK8000 Makefile to link statically against libstdc++ like so:
