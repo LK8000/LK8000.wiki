@@ -23,7 +23,7 @@ Cygwin creates a *NIX-like environment on Windows.
     * gdb
     * the debugging stub
 
-* Download the CeGCC cross compiler for PocketPC version 0.55 tarball (54 MB) by clicking here: [http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar](http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar).
+* Download the CeGCC cross-compiler for PocketPC version 0.55 tarball (54 MB) by clicking here: [http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar](http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar).
 * Start a Cygwin shell (e.g., using the Start Menu shortcut created during Cygwin setup), and go to the folder where the tarball was downloaded.
 * Extract the tarball by entering the command `tar -zxvf cegcc-cegcc-0.55.tar.gz`.
 * Then issue the following commands: 
