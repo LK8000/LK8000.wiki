@@ -68,6 +68,8 @@ ifeq ($(CONFIG_PC),y)
 LDLIBS := -Wl,-Bstatic -lstdc++  -lmingw32 -lcomctl32 -lkernel32 -luser32 -lgdi32 -ladvapi32 -lwinmm -lmsimg32
 ```
 
+This last change may not required anymore. If you still need to do this change, and if you're using LiveTracker then also add `-lwsock32`.
+
 * Build LK8000-PC.exe with:
 
 ```
