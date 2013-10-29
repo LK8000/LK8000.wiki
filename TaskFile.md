@@ -17,7 +17,8 @@ Task File Format Specification
 			<point idx="2" name="A01" ... />
 		</taskpoints>
 		<startpoints>
-			<point name="D02" />
+			<point idx="0" name="D02" />
+			<point idx="1" name="B01" />
 		</startpoints>
 		<waypoints>
 			<point name="D01" latitude="51.877967" longitude="-176.646033" altitude="5.486132" ... />
