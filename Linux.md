@@ -46,3 +46,21 @@ sudo ln -s -T i586-mingw32msvc-strip i386-mingw32-strip
 sudo ln -s -T i586-mingw32msvc-windres i386-mingw32-windres
 
 ```
+
+## Compiling
+From the root folder of LK8000 project to build the PC version of the exe file:
+```
+make TARGET=PC
+```
+
+Otherwise to build the PNA version:
+```
+make TARGET=PNA
+```
+
+### Speed-up compile process
+It is possible to build in parallel the objects using the option J (jobs) of make:
+```
+make -j 4 TARGET=PC
+```
+Where 4 is the number of cores/processors present on your machine.
