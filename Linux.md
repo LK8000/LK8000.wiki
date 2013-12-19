@@ -38,12 +38,12 @@ TCPATH :=i586-mingw32msvc-
 But, in this case, if you prefer to don't modify the makefile, in order to keep it equal to the one in the repository, it is possible to make links to your MinGW compiler tools with the following commands:
 ```
 cd /usr/bin
-sudo ln -s -T i586-mingw32msvc-gcc i386-mingw32-gcc
-sudo ln -s -T i586-mingw32msvc-ar i386-mingw32-ar
-sudo ln -s -T i586-mingw32msvc-g++ i386-mingw32-g++
-sudo ln -s -T i586-mingw32msvc-size i386-mingw32-size
-sudo ln -s -T i586-mingw32msvc-strip i386-mingw32-strip
-sudo ln -s -T i586-mingw32msvc-windres i386-mingw32-windres
+sudo ln -s -T i586-mingw32msvc-gcc i686-w64-mingw32-gcc
+sudo ln -s -T i586-mingw32msvc-ar i686-w64-mingw32-ar
+sudo ln -s -T i586-mingw32msvc-g++ i686-w64-mingw32-g++
+sudo ln -s -T i586-mingw32msvc-size i686-w64-mingw32-size
+sudo ln -s -T i586-mingw32msvc-strip i686-w64-mingw32-strip
+sudo ln -s -T i586-mingw32msvc-windres i686-w64-mingw32-windres
 
 ```
 
