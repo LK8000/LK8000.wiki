@@ -1,7 +1,16 @@
 # Linux
-This page describes the steps to setup a development environment on Ubuntu for LK8000. For other linux distributions these steps are similar.
+This page describes the steps to setup a development environment on Ubuntu for LK8000. For other Linux distributions these steps are similar.
+
+
 ## Cross compiler
 LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA and Pocket PC versions of LK8000.
+
+
+## Other necessary tools
+In order to compile it is necessary to install also xsltproc
+
+`sudo apt-get install xsltproc`
+
 
 ### Using pre-compiled binary distribution
 1. Go to [[http://cegcc.sourceforge.net/]] and download the older version (0.55) of cegcc (mandriva-cegcc-mingw32ce-0.55.tar.gz).
