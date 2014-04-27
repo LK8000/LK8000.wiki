@@ -1,16 +1,8 @@
 # Linux
 This page describes the steps to setup a development environment on Ubuntu for LK8000. For other Linux distributions these steps are similar.
 
-
 ## Cross compiler
 LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA and Pocket PC versions of LK8000.
-
-
-## Other necessary tools
-In order to compile it is necessary to install also xsltproc
-
-`sudo apt-get install xsltproc`
-
 
 ### Using pre-compiled binary distribution
 1. Go to [[http://cegcc.sourceforge.net/]] and download the older version (0.55) of cegcc (mandriva-cegcc-mingw32ce-0.55.tar.gz).
@@ -39,13 +31,16 @@ In shlobj.h is incorrect declaration of SHGetSpecialFolderPath(). Replace `/opt/
 In order to compile the PC version of LK8000 the mingw32 (Minimalist GNU for Windows) package needs to be installed.
 This package is usually available as an add-on package for most modern Linux distributions, but of course it's also possible to build from sources.
 
-When you install as add-on package (i.e. apt-get install mingw32), it may be required to make the following changes in the Makefile of LK8000:
+On the latest Debian 64 bit install the package gcc-mingw32:  `sudo apt-get install gcc-mingw32`
+
+Otherwise if gcc-mingw32 is not available install: mingw32: `apt-get install mingw32`
+But in this second case it is required to make the following changes in the Makefile of LK8000:
 ```basemake
 ifeq ($(CONFIG_PC),y)
 TCPATH :=i586-mingw32msvc-
 ```
 
-But, in this case, if you prefer to don't modify the makefile, in order to keep it equal to the one in the repository, it is possible to make links to your MinGW compiler tools with the following commands:
+But, if you prefer to don't modify the makefile, in order to keep it equal to the one in the repository, it is possible to make links to your MinGW compiler tools with the following commands:
 ```
 cd /usr/bin
 sudo ln -s -T i586-mingw32msvc-gcc i686-w64-mingw32-gcc
@@ -67,6 +62,9 @@ Otherwise to build the PNA version:
 ```
 make TARGET=PNA
 ```
+
+### Other necessary tools
+In order to compile it is necessary to install also xsltproc: `sudo apt-get install xsltproc`
 
 ### Speed-up compile process
 It is possible to build in parallel the objects using the option J (jobs) of make:
