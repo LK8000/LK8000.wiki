@@ -14,7 +14,8 @@ LK8000 needs a cross compiler called arm-mingw32ce in order to compile the PNA a
 Since you may have problems running pre-compiled binary because of incompatible library dependencies, it can be necessary to compile mingw32ce yourself.
 
 1. Checkout cegcc to some directory on the disk  
-`svn checkout https://cegcc.svn.sourceforge.net/svnroot/cegcc/tags/cegcc-0.55 cegcc-0.55`  
+`svn checkout https://svn.code.sf.net/p/cegcc/code/tags/cegcc-0.55 cegcc-0.55`
+  
 Version 0.55 is currently used by most developers, but also trunk@1449 works fine (although it generates 2 times larger executable)
 1. Make build directory  
 `mkdir  build`
