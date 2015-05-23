@@ -15,6 +15,7 @@
 - Update battery info only at 0.5Hz
 - Fixed Airspace AG token to be ignored
 - Permanent LONGSNAIL, no more in options
+- New Font size options for Map Overlays, Waypoints, Info pages and bottom bar (System Setup > 12 Fonts)
 
 **Linux**
 - Full Screen Option
