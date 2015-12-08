@@ -17,6 +17,11 @@
 - Permanent LONGSNAIL, no more in options
 - New Font size options for Map Overlays, Waypoints, Info pages and bottom bar (System Setup > 12 Fonts)
 
+- added new switchable optimizer mode "start on leg" (Display 2/3 -> Optimizer Mode or Analysis page)
+- added radio control suppport driver for KRT2 (Config1/3 -> Radio)
+- added generic radio control driver PVCOM (NMEA splitter via arduino in progress)
+- improved FAI sectors (open second sector in 25/45% threshold transition)
+
 **Linux**
 - Full Screen Option
 - Fixed Linux TTY port initialize
