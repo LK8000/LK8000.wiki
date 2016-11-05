@@ -5,7 +5,7 @@ This page describes the steps to setup a development environment on a Debian (v7
 In this case the native compiler will be used, since we are compiling for the same architecture ;)
 
 ### Install all the necessary tools
-`sudo apt-get install build-essential libsdl1.2-dev libsdl-mixer1.2-dev libzzip-dev imagemagick libboost-dev libfreetype6-dev libpng-dev`
+`sudo apt-get install build-essential libsdl1.2-dev libsdl-mixer1.2-dev libzzip-dev libboost-dev libfreetype6-dev libpng-dev xsltproc imagemagick`
 
 ### Compile
 Form the root of LK8000 project:
