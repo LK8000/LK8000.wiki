@@ -55,7 +55,7 @@ make TARGET=PC all
 ## Other necessary tools
 In order to compile it is necessary to install also xsltproc:
 ```
-sudo apt-get install xsltproc
+sudo apt-get install xsltproc zip
 ```
 
 ## Speed-up compile process
