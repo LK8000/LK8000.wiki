@@ -14,6 +14,7 @@ cd GeographicLib-build-lx
 make
 sudo make install
 
+Finally, you must update the library index, with  ldconfig . You are done.
 
 install for PC toolchain 
 
