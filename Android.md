@@ -1,7 +1,7 @@
 - Install android studio  
 https://developer.android.com/studio/index.html
 
-- Open Android studio and install NDK,LLDB  and Cmake tools. For this follow instruction here : https://developer.android.com/ndk/guides/index.html
+- Open Android studio and install NDK,LLDB  and CMake tools. For this follow instruction here : https://developer.android.com/ndk/guides/index.html
 
 - Open project : <local branch>/android-studio
 
