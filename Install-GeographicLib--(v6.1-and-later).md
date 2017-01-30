@@ -25,3 +25,5 @@ cd GeographicLib-build-pc
 make
 sudo make install
 
+install for Android toolchain
+On Android GeographicLib is automatically downloaded and compiled by CMake
