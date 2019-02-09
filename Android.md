@@ -11,19 +11,6 @@ https://developer.android.com/studio/index.html
 
 - build and run on AVD or real device
 
-[ If you are using Android Studuo version > 2.2 this step is not required
-
-   _NDK r13b need patching for building the ASM file. 
-   You need to replace "**android.toolchain.cmake**" in your Android Studio installation folder: AndroidStudio\sdk\ndk-   bundle\build\cmake 
-
-   _AndroidStudio can also be found with different name inside _
-   _C:\Users\yourname\AppData\Local\Android\)_
-
-   with  "<your LK8000 local branch>/Scripts/android.toolchain.cmake". 
-
-   For more information about this patch : https://android.googlesource.com/platform/ndk.git/+/5e2e42a4eb0e637f6ad31520ef6e015dbd2dca58%5E%21/_
-
-]
 
 If you upgrade Android Studio, before recompiling you need to remove from your GIT repository on PC
 
