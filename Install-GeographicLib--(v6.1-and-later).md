@@ -10,7 +10,7 @@ install for linux toolchain
 cd ~/tmp
 mkdir GeographicLib-build-lx
 cd GeographicLib-build-lx
-../GeographicLib-1.46/configure
+../GeographicLib-1.50.1/configure
 sudo make install
 ```
 Finally, you must update the library index, with  ldconfig . You are done.
@@ -19,7 +19,7 @@ install for PC toolchain
 cd ~/tmp
 mkdir GeographicLib-build-pc
 cd GeographicLib-build-pc
-../GeographicLib-1.46/configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32
+../GeographicLib-1.50.1/configure --host=i686-w64-mingw32 --prefix=/usr/i686-w64-mingw32
 sudo make install
 ``` 
 On Android GeographicLib is automatically downloaded and compiled by CMake
