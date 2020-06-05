@@ -15,7 +15,7 @@ Using last git for windows version you can use this command  :
 - build and run on AVD or real device
 
 
-If you upgrade Android Studio, before recompiling you need to remove from your GIT repository on PC
+If you upgrade Android Studio, or if you change the NDK / SDK version used, before recompiling you need to remove from your GIT repository on PC
 
 LK8000/android-studio/app/build and 
 app/Thirdparty 
