@@ -10,6 +10,7 @@ Welcome to the LK8000 project Developer's Guide. It's currently under constructi
 ## Compilation Environment Setup
 * [[Linux]]
 * [[Windows]]
+* [[Android]]
 
 ## Tips and Tricks
 * [[Code Reversibility with #ifdef]]
