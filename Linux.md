@@ -1,5 +1,5 @@
 # Linux
-This page describes the steps to setup a development environment on a Debian (v7 or 8) or Ubuntu Linux distribution for LK8000. For other Linux distributions these steps are similar. When compile for other platforms a cross-compiler will be required.
+This page describes the steps to setup a development environment on a Debian (v7 or 8) or Ubuntu Linux distribution for LK8000. For other Linux distributions these steps are similar. When compiling for other platforms a cross-compiler will be required.
 
 ## Linux executable
 In this case the native compiler will be used, since we are compiling for the same architecture ;)
