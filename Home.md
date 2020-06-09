@@ -10,6 +10,7 @@ Welcome to the LK8000 project Developer's Guide. It's currently under constructi
 ## Compilation Environment Setup
 * [[Linux]]
 * [[Windows]]
+* [[Linux via Windows WSL2]]
 * [[Android]]
 
 ## Tips and Tricks
