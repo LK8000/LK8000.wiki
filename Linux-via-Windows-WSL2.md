@@ -5,15 +5,16 @@ WSL2 is recommended vs. WSL as it [improves file system performance](https://doc
 
 Additionally you may want to install the enhanced Windows Terminal from the Windows Store that offers a few bells & wistles such as tabs support.  
 
+### Setup your environment
 Now that WSL2 is setup, open your new Ubuntu terminal and follow the [[Linux]] steps. 
 
 #### Symlinks for android build
-If you intend to build for android, don't forget about symlinks, i.e. to clone your LK8000 Fork, run WSL **as admin** and clone your repo with symlinks:
+If you intend to build for android, don't forget about symlinks: when cloning your LK8000 Fork, run WSL **as admin** and clone your repo with symlinks. If you forget this step some symbolic links will be wrong and the android build will fail.
 ```
 git clone -c core.symlinks=true https://github.com/your_git_user/LK8000.git
 ```
 
-Don't forget to [[Install-GeographicLib--(v6.1-and-later)]]
+If you haven't done so, [[Install-GeographicLib--(v6.1-and-later)]]
 
 Also install MinGW: 
 ```
