@@ -9,7 +9,7 @@ Additionally you may want to install the enhanced Windows Terminal from the Wind
 Now that WSL2 is setup, open your new Ubuntu terminal and follow the [[Linux]] steps. 
 
 #### Symlinks for android build
-If you intend to build for android, don't forget about symlinks: when cloning your LK8000 Fork, run WSL **as admin** and clone your repo with symlinks. If you forget this step some symbolic links will be wrong and the android build will fail.
+If you intend to build for android, don't forget about symlinks: when cloning your LK8000 fork, run WSL **as admin** and clone your repo with symlinks. If you forget this step some symbolic links will be wrong and the android build will fail.
 ```
 git clone -c core.symlinks=true https://github.com/your_git_user/LK8000.git
 ```
