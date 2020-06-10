@@ -1,6 +1,6 @@
 **Welcome to the LK8000 developers team!!! :-)**
 
-Below are guidelines for using your Git fork in a way that will help the main developers team (Paolo) review and merge your changes.
+Below are guidelines for using your Git fork in a way that will help the main developers team review and merge your changes.
 
 **Terminology:**
 
