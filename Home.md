@@ -16,3 +16,4 @@ Welcome to the LK8000 project Developer's Guide. It's currently under constructi
 ## Tips and Tricks
 * [[Code Reversibility with #ifdef]]
 * [[Compilation with DMALLOC Heap Checker]]
+* [[Translating and modifying text strings]]
