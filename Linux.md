@@ -19,13 +19,14 @@ make TARGET=LINUX all
 In this case it will be necessary to install the arm-mingw32ce cross compiler.
 
 ### Install the arm-mingw32ce cross compiler
-1. Make sure that libmpc2 is installed:
-`sudo apt-get install libmpc2`
-2. If it is not possible to get it in your distribution, download an install it manually from here: http://packages.ubuntu.com/precise/libmpc2
-3. Add the following line to your /etc/apt/sources.list:
-`deb http://max.kellermann.name/debian wheezy main`
-4. `apt-get update`
-5. `apt-get install gcc-arm-mingw32ce`
+1. download prebuild toolchain:
+`wget http://lk8000.it/toolchain/arm-mingw32ce-9.3.0.buster.x86_64.tar.xz`
+2. extract archive:
+`tar -xJf arm-mingw32ce-9.3.0.buster.x86_64.tar.xz`
+2. move it where you want to install toolchain ex: /opt/
+`mv arm-mingw32ce /opt/arm-mingw32ce`
+3. add toolchain path to PATH envVar
+`PATH=$PATH:/opt/arm-mingw32ce/bin`
 
 ### Cross-compile
 Form the root of LK8000 project:
