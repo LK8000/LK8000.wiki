@@ -1,12 +1,12 @@
 
 Download source
-``` console
+``` bash
 cd ~/tmp
 wget http://freefr.dl.sourceforge.net/project/geographiclib/distrib/GeographicLib-1.50.1.tar.gz
 tar xzf GeographicLib-1.50.1.tar.gz 
 ```
 install for linux toolchain
-``` console
+``` bash
 cd ~/tmp
 mkdir GeographicLib-build-lx
 cd GeographicLib-build-lx
@@ -15,7 +15,7 @@ sudo make install
 ```
 Finally, you must update the library index, with  ldconfig . You are done.
 install for PC toolchain 
-``` console
+``` bash
 cd ~/tmp
 mkdir GeographicLib-build-pc
 cd GeographicLib-build-pc
