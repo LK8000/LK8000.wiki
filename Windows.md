@@ -30,48 +30,25 @@ Note: if you want a shorter build time, add a -j16 (or whatever number of thread
 You have setup the environment to build for other targets too, though [[Android]] requires further steps. 
 
 
-## Cygwin
+## Cygwin_X86
 Cygwin creates a *NIX-like environment on Windows.
 
-* Download and set up [Cygwin](http://www.cygwin.com/) with at least the following packages:
-    * binutils
-    * includes
-    * gcc bootstrap
-    * newlib
-    * dll preliminary, not thread-capable
-    * CE libraries
-    * gcc, g++ complete build
-    * dll complete
-    * additional libraries (threads support, C++ DLL)
-    * gdb
-    * the debugging stub
+* Download and set up [Cygwin](http://www.cygwin.com/) with at least the following packages and there dependencies:
+    * make
+    * mingw64-i686-gcc-g++
+    * zip
+    * gdb (version 9.2-1)
+    * wget
 
-* Download the CeGCC cross-compiler for PocketPC version 0.55 tarball (54 MB) by clicking here: [http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar](http://cegcc.svn.sourceforge.net/viewvc/cegcc/tags/cegcc-0.55/?view=tar).
-* Start a Cygwin shell (e.g., using the Start Menu shortcut created during Cygwin setup), and go to the folder where the tarball was downloaded.
-* Extract the tarball by entering the command `tar -zxvf cegcc-cegcc-0.55.tar.gz`.
-* Then issue the following commands: 
-```
-cd cegcc-0.55/src
-mkdir build
-cd build
- ../scripts/build-mingw32ce.sh
-```
-* Wait...  The build script should eventually complete successfully, having built the cross-compiler in Cygwin's `/opt/mingw32ce/` directory.  Confirm that this folder exists and isn't empty.
-* Exit the Cygwin shell.
-* Replace the _shlobj.h_ file with one "patched" to work for LK8000:
-    * Go to [https://gist.github.com/820689](https://gist.github.com/820689).
-    * Click "download", and save the file.  To simplify the next steps, change the (very long) file name to something brief (e.g., _shlobj.tar.gz_), and save it in your Cygwin directory (e.g., `C:\cygwin`).
-    * Start a Cygwin shell, navigate (using the "cd" command) to the folder where you saved the downloaded file, and extract the file by executing this command: `tar -zxvf shlobj.tar.gz`.
-    * Replace the _shlobj.h_ at `cygwin/opt/mingw32ce/arm-mingw32ce/include` with the one just extracted.
-* Add `/opt/mingw32ce/bin:` to the PATH setting (inserting it just after "PATH=") in the file `C:\cygwin\etc\profile`.
-* Start the Cygwin shell again (`printenv PATH` should show the modified PATH).
-* Modify the LK8000 Makefile to link statically against libstdc++ like so:
-```
-LDLIBS := -Wl,-Bstatic -lstdc++  -Wl,-Bdynamic -lcommctrl
-```
-* `make TARGET=PNA` should result in an LK8000-PNA.exe.
+* install GeographicLib from source using script available in source:
+ ```shell
+./Scripts/install-mingw-w64-depends.sh
+ ```
 
-## MinGW
+* `make TARGET=PC distrib` should result in an 'PC-install.zip'.
+
+
+## MinGW (deprecated)
 * Install [MinGW](http://www.mingw.org/), make sure to install the C++ compiler and the MinGW Developer toolkit.
 * Start a MinGW shell.
 * Download the LK8000 sources.
