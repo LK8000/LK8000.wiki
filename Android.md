@@ -6,7 +6,7 @@ https://developer.android.com/studio/index.html
 - If you are using Android Studio on Windows system you should also enable symboling link creation for you user or run git as Administrator ( http://answers.perforce.com/articles/KB/3472/?q=enabling&l=en_US&fs=Search&pn=1 ). 
 Using last git for windows version you can use this command  : 
 
-`git clone -c core.symlinks=true https://github.com/LK8000/LK8000`
+`git clone -c core.symlinks=true --recurse-submodules https://github.com/LK8000/LK8000`
 
 - Open project : <local branch>/android-studio
 
