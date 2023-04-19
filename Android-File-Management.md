@@ -1,0 +1,3 @@
+Since Android 10, application can't read/write files outside it's own storage space without asking to the users to select the file using stock android file management UI, it's fact we need to deal with that ...
+
+if shortcut to open stock android file explorer is not available on your device you can add it installing this app : https://play.google.com/store/apps/details?id=org.aospstudio.files&hl=ln
