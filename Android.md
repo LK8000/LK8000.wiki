@@ -1,7 +1,7 @@
 - Install android studio  
 https://developer.android.com/studio/index.html
 
-- Open Android studio and install NDK,LLDB  and CMake tools. For this follow instruction here : https://developer.android.com/ndk/guides/index.html
+- Open Android studio and install NDK,LLDB and CMake tools. For this follow instruction here : https://developer.android.com/ndk/guides/index.html
 
 - If you are using Android Studio on Windows system you should also enable symboling link creation for you user or run git as Administrator ( http://answers.perforce.com/articles/KB/3472/?q=enabling&l=en_US&fs=Search&pn=1 ). 
 Using last git for windows version you can use this command  : 
