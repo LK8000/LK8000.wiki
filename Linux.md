@@ -52,13 +52,6 @@ make TARGET=PC all
 ```
 
 
-
-## Other necessary tools
-In order to compile it is necessary to install also xsltproc:
-```
-sudo apt-get install xsltproc zip
-```
-
 ## Speed-up compile process
 It is possible to build in parallel the objects using the option J (jobs) of make:
 ```
