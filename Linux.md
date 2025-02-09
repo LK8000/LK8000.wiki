@@ -27,6 +27,8 @@ In this case it will be necessary to install the arm-mingw32ce cross compiler.
 `mv arm-mingw32ce /opt/arm-mingw32ce`
 3. add toolchain path to PATH envVar
 `PATH=$PATH:/opt/arm-mingw32ce/bin`
+4. add libfl-dev:
+`sudo apt install libfl-dev`
 
 ### Cross-compile
 Form the root of LK8000 project:
