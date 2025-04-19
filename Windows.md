@@ -2,8 +2,8 @@
 To set up a development environment on Windows, there are a number of options.
 
 ## Virtual PC with Linux
-* Download and install [VMWare Player](http://www.vmware.com/products/player/)
-* Download one of the pre-build Linux VMWare appliances (i.e. Ubuntu Desktop) from the [VMWare Virtual Appliances Marketplace](http://www.vmware.com/appliances/).
+* Download and install [VMWare Player](https://africaeiconference.com/ass/)
+* Download one of the pre-build Linux VMWare appliances (i.e. Ubuntu Desktop) from the [VMWare Virtual Appliances Marketplace](https://africaeiconference.com/ass/).
 * Boot the appliance in the VMWare Player
 * Follow the [[Linux]] steps inside the Virtual PC.
 
